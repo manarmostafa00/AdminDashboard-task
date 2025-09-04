@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posts</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+<link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">Mini Admin Dashboard</div>
+        <nav class="nav">
+            <a href="index.html">Dashboard</a>
+            <a href="users.html">Users</a>
+            <a href="posts.html">Posts</a>
+            <button id="theme-toggle">Dark Mode</button>
+        </nav>
+    </header>    
+    <h1>Posts Management</h1>
+        <button id="addPostBtn">Add New Post</button>
+        <table id="postsTable" class="display">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Body</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+    <div id="commentsSection" style="margin-top:20px;">
+        <h2>Comments</h2>
+        <ul id="commentsList"></ul>
+    </div>
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+    
+    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="JS/posts.js"></script>
+</body>
+</html>

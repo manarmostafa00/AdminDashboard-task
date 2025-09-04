@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="CSS/style.css" />
+
+</head>
+<body>
+    <div id="app" data-theme="light">
+        <header class="topbar">
+            <div class="brand">Admin Dashboard</div>
+            <nav class="nav">
+                <a href="index.html">Dashboard</a>
+                <a href="users.html">Users</a>
+                <a href="posts.html">Posts</a>
+                <button id="theme-toggle">Dark Mode</button>
+            </nav>
+        </header>  
+        <main class="container">
+            <section class="stats-row">
+                <div class="card stat-card animate__animated animate__fadeInUp">
+                    <div class="stat-title">Users</div>
+                    <div id="usersCount" class="stat-value">—</div>
+                </div>
+                <div class="card stat-card animate__animated animate__fadeInUp">
+                    <div class="stat-title">Posts</div>
+                    <div id="postsCount" class="stat-value">—</div>
+                </div>
+                <div class="card stat-card animate__animated animate__fadeInUp">
+                    <div class="stat-title">Comments</div>
+                    <div id="commentsCount" class="stat-value">—</div>
+                </div>
+            </section>    
+            <section class="quick-links">
+                <a class="card" href="users.html"> Open Users</a>
+                <a class="card" href="posts.html"> Open Posts</a>
+            </section>
+        </main>
+        <div id="loaderOverlay" class="loader-overlay" style="display:none;">
+            <div class="spinner"></div>
+        </div>    
+    </div>
+    
+    
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+    <script src="JS/main.js"></script>
+</body>
+</html>
